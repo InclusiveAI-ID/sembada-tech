@@ -1,0 +1,41 @@
+.section {
+  padding: var(--space-16) 0;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: var(--space-24) 0;
+  }
+}
+
+.section-bg-white {
+  background-color: var(--color-white);
+}
+
+.section-bg-light {
+  background-color: var(--color-light);
+}
+
+.section-bg-navy {
+  background-color: var(--color-navy);
+  color: var(--color-text-on-dark);
+}
+
+.section-bg-navy h1,
+.section-bg-navy h2,
+.section-bg-navy h3,
+.section-bg-navy h4 {
+  color: var(--color-white);
+}
+
+.section-bg-charcoal {
+  background-color: var(--color-charcoal);
+  color: var(--color-text-on-dark);
+}
+
+.section-bg-charcoal h1,
+.section-bg-charcoal h2,
+.section-bg-charcoal h3,
+.section-bg-charcoal h4 {
+  color: var(--color-white);
+}
